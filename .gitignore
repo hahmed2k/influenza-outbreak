@@ -220,3 +220,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw NOAA climate downloads (large; re-created by code/NOAA_climate_EDA.ipynb)
+data/noaa/
