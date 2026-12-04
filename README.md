@@ -119,7 +119,7 @@ pip install -r requirements.txt
 ## Team Members
 
 - Rachie Yim
-- Sebastian Birouty
+- Sebastian Prestia
 - Haroon Ahmed
 - Daniel Birouty
 - Ayaan Khan
