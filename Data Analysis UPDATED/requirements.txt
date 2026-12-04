@@ -1,0 +1,13 @@
+# Python 3.12; versions tested on macOS.
+numpy==2.2.6
+pandas==3.1.2
+matplotlib==3.11.2
+geopandas==1.2.1
+scipy==1.18.1
+pymc==5.25.1
+pytensor==2.31.7
+arviz==0.22.0
+nutpie==0.15.2
+numba==0.61.2
+ipykernel==7.4.0
+ipython==9.19.1
