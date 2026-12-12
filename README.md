@@ -30,6 +30,31 @@ Meteorological data span 2010–2026.
 
 **Note:** Influenza-like illness (ILI) does not necessarily represent laboratory-confirmed influenza, as other respiratory infections may produce similar symptoms.
 
+## Repository Structure
+
+All essential project files, including the final dataset, analysis notebooks, saved model outputs, and Python dependencies, are located in the `Data Analysis UPDATED/` directory. This directory serves as the primary workspace for reproducing the analyses and results presented in our final report.
+
+```text
+├── Data Analysis UPDATED/                 # Primary project directory
+│   ├── tl_2026_us_state/                   # U.S. state geographic boundary data
+│   ├── .gitignore
+│   ├── Analysis.ipynb                      # Main analysis & modeling
+│   ├── Spatial_rachie.ipynb                # Spatial statistical analysis
+│   ├── VisualizationsAndClustering.ipynb   # Visualizations, PCA, & clustering
+│   ├── final_dataset.csv                   # Final integrated dataset
+│   ├── requirements.txt                    # Python dependencies
+│   └── spatial_fit_bym2_season.npz         # Saved BYM2 model output
+├── EDA/                                   # Exploratory Data Analysis files
+├── data/                                  # ACS, NOAA, NASA, CDC cleaned datasets
+├── figures/                               # Supplementary visualizations
+├── report/                                # Final project report
+│   └── Data 275P Final Report.pdf                           
+├── .gitignore
+└── README.md
+```
+
+**Note:** The `Data Analysis UPDATED/` directory contains the complete set of files relevant to the final project. Other directories and files contain preliminary analyses, intermediate datasets, and supplementary materials.
+
 ## Methodology
 
 ### 1. Data Preprocessing & Exploratory Data Analysis
@@ -91,32 +116,13 @@ The seasonality-adjusted Beta-Binomial BYM2 model achieved a Mean Absolute Error
 - The seasonality-adjusted Beta-Binomial BYM2 model outperformed the persistence baseline in terms of Mean Absolute Error.
 - Residual spatial autocorrelation suggests that some geographic patterns remain unexplained by the final model.
 
-## Repository Structure
-
-All essential project files, including the final dataset, analysis notebooks, model outputs, and dependencies, are found in the `Data Analysis UPDATED/` directory. This directory serves as the primary workspace for reproducing the analyses and results presented in our final report.
-
-```text
-├── Data Analysis UPDATED/                 # Primary project directory
-│   ├── tl_2026_us_state/                   # U.S. state geographic boundary data
-│   ├── .gitignore
-│   ├── Analysis.ipynb                     # Main analysis & modeling
-│   ├── Spatial_rachie.ipynb               # Spatial statistical analysis
-│   ├── VisualizationsAndClustering.ipynb  # Visualizations, PCA, & clustering
-│   ├── final_dataset.csv                  # Final integrated dataset
-│   ├── requirements.txt                   # Python dependencies
-│   └── spatial_fit_bym2_season.npz        # Saved BYM2 model output
-├── data/                                 # Supplementary data files
-├── figures/                              # Supplementary visualizations
-├── notebooks/                            # Supplementary notebooks
-├── report/                               # Documentation & reports
-    └── Data 275P Final Report.pdf        # Report discussing premise, methodology, & results
-├── .gitignore
-└── README.md
-```
-
-**Note:** The `Data Analysis UPDATED/` directory contains the complete set of files relevant to the final project. Other directories and files contain preliminary analyses, intermediate datasets, and supplementary materials.
-
 ## Installation
+
+Navigate to the primary project directory:
+
+```bash
+cd "Data Analysis UPDATED"
+```
 
 Install the required Python dependencies:
 
