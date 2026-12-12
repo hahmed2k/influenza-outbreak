@@ -109,7 +109,7 @@ All essential project files, including the final dataset, analysis notebooks, mo
 ├── figures/                              # Supplementary visualizations
 ├── notebooks/                            # Supplementary notebooks
 ├── report/                               # Documentation & reports
-    └── Data 275P Final Report.pdf        # Report documenting our methodology & results
+    └── Data 275P Final Report.pdf        # Report discussing premise, methodology, & results
 ├── .gitignore
 └── README.md
 ```
