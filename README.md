@@ -35,19 +35,20 @@ Meteorological data span 2010–2026.
 All essential project files, including the final dataset, analysis notebooks, saved model outputs, and Python dependencies, are located in the `Data Analysis UPDATED/` directory. This directory serves as the primary workspace for reproducing the analyses and results presented in our final report.
 
 ```text
-├── Data Analysis UPDATED/                 # Primary project directory
+├── Data Analysis UPDATED/                  # Primary project directory
 │   ├── tl_2026_us_state/                   # U.S. state geographic boundary data
 │   ├── .gitignore
 │   ├── Analysis.ipynb                      # Main analysis & modeling
+|   ├── DataCombinerintoOneDataset.ipynb    # Integrates Datasets into One
 │   ├── Spatial_rachie.ipynb                # Spatial statistical analysis
 │   ├── VisualizationsAndClustering.ipynb   # Visualizations, PCA, & clustering
 │   ├── final_dataset.csv                   # Final integrated dataset
 │   ├── requirements.txt                    # Python dependencies
 │   └── spatial_fit_bym2_season.npz         # Saved BYM2 model output
-├── EDA/                                   # Exploratory Data Analysis files
-├── data/                                  # ACS, NOAA, NASA, CDC cleaned datasets
-├── figures/                               # Supplementary visualizations
-├── report/                                # Final project report
+├── EDA/                                    # Exploratory Data Analysis files
+├── data/                                   # ACS, NOAA, NASA, CDC cleaned datasets
+├── figures/                                # Supplementary visualizations
+├── report/                                 # Final project report
 │   └── Data 275P Final Report.pdf                           
 ├── .gitignore
 └── README.md
