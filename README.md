@@ -93,15 +93,28 @@ The seasonality-adjusted Beta-Binomial BYM2 model achieved a Mean Absolute Error
 
 ## Repository Structure
 
+All essential project files, including the final dataset, analysis notebooks, model outputs, and dependencies, are found in the `Data Analysis UPDATED/` directory. This directory serves as the primary workspace for reproducing the analyses and results presented in our final report.
+
 ```text
-├── data/              # Raw & processed datasets
-├── figures/           # Visualizations & model results
-├── notebooks/         # EDA, preprocessing, & modeling
-├── report/            # Documentation & reports
-├── requirements.txt   # Python dependencies
+├── Data Analysis UPDATED/                 # Primary project directory
+│   ├── tl_2026_us_state/                   # U.S. state geographic boundary data
+│   ├── .gitignore
+│   ├── Analysis.ipynb                     # Main analysis & modeling
+│   ├── Spatial_rachie.ipynb               # Spatial statistical analysis
+│   ├── VisualizationsAndClustering.ipynb  # Visualizations, PCA, & clustering
+│   ├── final_dataset.csv                  # Final integrated dataset
+│   ├── requirements.txt                   # Python dependencies
+│   └── spatial_fit_bym2_season.npz        # Saved BYM2 model output
+├── data/                                 # Supplementary data files
+├── figures/                              # Supplementary visualizations
+├── notebooks/                            # Supplementary notebooks
+├── report/                               # Documentation & reports
+    └── Data 275P Final Report            # Report documenting our methodology & results
 ├── .gitignore
 └── README.md
 ```
+
+**Note:** The `Data Analysis UPDATED/` directory contains the complete set of files relevant to the final project. Other directories and files contain preliminary analyses, intermediate datasets, and supplementary materials.
 
 ## Installation
 
